@@ -1,0 +1,3 @@
+Idag har jag skickat med id via sessions. Jag har gjort så att man kan update tabellen users och lägga in vilket id ens stjärntecken har också. 
+Även lyckats göra så att man kan lägga upp inlägg. Så man skriver in det man vill skriva i ett form och sen så sparas det i en tabell över post och då sparas även användarnamnet på personen som har publiserat inlägget. 
+Nu försöker jag lägga till en till route där man kan se inläggen som publicerats 
